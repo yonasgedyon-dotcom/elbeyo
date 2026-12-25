@@ -1,0 +1,6 @@
+{
+  "name": "Looply",
+  "description": "A vertical short-form video feed app with swipe reels, likes, comments, bookmarks, discover search, creator profiles, and real video/photo posting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
